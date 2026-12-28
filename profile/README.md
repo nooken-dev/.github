@@ -1,8 +1,8 @@
 # Nooken
 
-**A playable 3D workspace for Linux.**
+**Works like a desktop, feels like a game.**
 
-Nooken is a Wayland window manager built with Godot. Walk around an island, sit at a desk, and launch your regular Linux apps. Tile windows on the desktop or put them on movable screens in the 3D world. Each desk can keep its own app session, so you can pick up where you left off.
+Nooken is a 3D workspace set on an island. Walk up to a desk and open your apps. Tile their windows on the desktop or move them onto screens in the 3D world. Each desk can keep its own app session, so you can switch projects and pick up where you left off.
 
 [Website](https://nooken.dev/) · [Documentation](https://nooken.dev/guides/) · [Plugins](https://plugins.nooken.dev/) · [Source code](https://github.com/nooken-dev/nooken)
 
